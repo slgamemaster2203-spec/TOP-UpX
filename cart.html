@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TopUpX Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="logo">🛒 Cart</h1>
+
+
+<div class="card">
+
+<h2 id="product"></h2>
+<h2 id="price"></h2>
+
+
+<h3>Enter Free Fire UID 🆔</h3>
+
+<input id="uid" placeholder="Your UID">
+
+
+<br><br>
+
+<button onclick="verifyUID()">
+Verify UID
+</button>
+
+
+<p id="message"></p>
+
+
+<button id="payment" disabled onclick="pay()">
+Continue Payment 💳
+</button>
+
+
+</div>
+
+
+<script>
+
+document.getElementById("product").innerHTML =
+"Product: "+localStorage.getItem("product");
+
+
+document.getElementById("price").innerHTML =
+"Price: Rs."+localStorage.getItem("price");
+
+
+
+function verifyUID(function verifyUID(){
+
+let uid = document.getElementById("uid").value;
+
+if(uid.length >= 8){
+
+let playerName = "SADEW GAMING"; // මෙතන real API name එක එනවා
+
+document.getElementById("message").innerHTML =
+"✅ UID Verified <br> Player Name: " + playerName;
+
+document.getElementById("payment").disabled=false;
+
+}
+
+else{
+
+document.getElementById("message").innerHTML =
+"❌ Invalid UID";
+
+}
+
+}){
+
+let uid=document.getElementById("uid").value;
+
+
+if(uid.length >= 8){
+
+document.getElementById("message").innerHTML =
+"✅ UID Verified";
+
+document.getElementById("payment").disabled=false;
+
+}
+
+else{
+
+document.getElementById("message").innerHTML =
+"❌ Invalid UID";
+
+}
+
+}
+
+
+
+function pay(){
+
+alert("Payment System Opening...");
+
+}
+
+</script>
+
+
+</body>
+</html>

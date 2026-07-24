@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#05001a,#003366);
+    color:white;
+    text-align:center;
+}
+
+.logo{
+    font-size:45px;
+    color:#00eaff;
+    text-shadow:0 0 20px #00eaff;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 20px #00eaff;
+}
+
+.price{
+    color:#ffd700;
+    font-size:25px;
+}
+
+button{
+    padding:12px 25px;
+    border:0;
+    border-radius:20px;
+    background:#00eaff;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:disabled{
+    background:gray;
+}
+
+input{
+    padding:12px;
+    border-radius:10px;
+    border:0;
+}

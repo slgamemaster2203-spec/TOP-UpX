@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TopUpX Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="logo">🔥 TopUpX 🔥</h1>
+
+<h3>Free Fire Top-Up Store 💎</h3>
+
+
+<div class="card">
+<h2>💎 Weekly Lite</h2>
+<p class="price">Rs.120</p>
+
+<button onclick="buy('Weekly Lite','120')">
+Buy Now
+</button>
+</div>
+
+
+<div class="card">
+<h2>💎 Weekly</h2>
+<p class="price">Rs.480</p>
+
+<button onclick="buy('Weekly','480')">
+Buy Now
+</button>
+</div>
+
+
+<div class="card">
+<h2>💎 Monthly</h2>
+<p class="price">Rs.2520</p>
+
+<button onclick="buy('Monthly','2520')">
+Buy Now
+</button>
+</div>
+
+
+<script>
+
+function buy(name,price){
+
+localStorage.setItem("product",name);
+localStorage.setItem("price",price);
+
+window.location="cart.html";
+
+}
+
+</script>
+
+
+</body>
+</html>
